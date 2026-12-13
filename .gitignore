@@ -1,0 +1,13 @@
+/.build/
+/dist/
+/build/
+/.venv/
+__pycache__/
+*.py[cod]
+*.spec
+*.log
+.env
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,1 @@
+"""VPN Check desktop diagnostics."""
